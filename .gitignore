@@ -1,0 +1,27 @@
+# File eksekusi (Binaries)
+*.exe
+*.out
+*.app
+
+# Dynamic Link Libraries (DLLs)
+
+*.so
+*.dylib
+
+# File Model Deep Learning (Model AI)
+# Sangat disarankan tidak mem-push file .onnx atau .pt ke GitHub karena ukurannya membebani repo.
+
+*.pt
+*.weights
+*.h5
+
+
+
+# File konfigurasi IDE & OS
+.vscode/
+.idea/
+*.suo
+*.sln
+CMakeCache.txt
+CMakeFiles/
+.DS_Store
